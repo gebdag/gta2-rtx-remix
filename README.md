@@ -28,12 +28,15 @@ A Direct3D 9 renderer for GTA2, built for RTX Remix.
 
 - GTA2 (built and tested against the freely available v9.6 release; v11.44 should work too, started with gta2.exe)
 - RTX Remix runtime
-- Windows 10 or 11, 64-bit
+- Windows 10 or 11, 64-bit, or Linux through Proton (see [docs/LINUX.md](docs/LINUX.md))
 
 ## Installing
 
 Download a release and follow `gta2dx9_README.txt` inside it. In short: unzip into the
 GTA2 folder, run `install.reg` and start `gta2.exe`.
+
+On Linux, `tools/linux/install-gta2-rtx-linux.sh` sets everything up under Proton. See
+[docs/LINUX.md](docs/LINUX.md) for what it does and for known issues.
 
 ## Building
 
@@ -57,8 +60,8 @@ dll/        gta2dx9.dll, the renderer
 vid/        gta2dx9_vid.dll, the video device shim
 src/        map, style, mesh, camera and D3D9 renderer code used by the DLL
 package/    release files: settings, registry files, player README, tuned ini files
-tools/      development tools
-docs/       research notes
+tools/      development tools; tools/linux has the Linux install script
+docs/       research notes and the Linux guide (LINUX.md)
 ```
 
 Technical notes on the renderer are in `dll/README.md`.
